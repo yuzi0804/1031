@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <title>可領養動物</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav">
+    <a href="index.html" class="nav__link">首頁</a>
+    <a href="animals.html" class="nav__link">可領養動物</a>
+    <a href="adopt.html" class="nav__link">我要領養</a>
+    <a href="contact.html" class="nav__link">聯絡我們</a>
+  </nav>
+
+  <div class="container">
+    <h1>🐾 可領養的毛孩們</h1>
+    <p style="text-align:center;">看看牠們的笑容，也許有一隻正等著你 💕</p>
+
+    <div class="gallery">
+  <!-- 小福 -->
+  <div class="animal-card">
+    <img src="images/Shiba_Inu_5.webp" alt="柴犬小福" class="animal-img" onclick="document.getElementById('info1').showModal()">
+    <p>🐶 柴犬小福</p>
+  </div>
+
+  <dialog id="info1" class="animal-dialog">
+    <h2>🐶 小福</h2>
+    <img src="images/Shiba_Inu_5.webp" alt="柴犬小福" class="dialog-img">
+    <p>年齡：約 2 歲<br>個性：活潑、喜歡曬太陽 ☀️<br>健康狀況：已結紮，定期施打疫苗</p>
+    <button class="btn" onclick="this.closest('dialog').close()">關閉</button>
+  </dialog>
+
+  <!-- 阿寶 -->
+  <div class="animal-card">
+    <img src="images/images.jpg" alt="米克斯阿寶" class="animal-img" onclick="document.getElementById('info2').showModal()">
+    <p>🐾 米克斯阿寶</p>
+  </div>
+
+  <dialog id="info2" class="animal-dialog">
+    <h2>🐾 阿寶</h2>
+    <img src="images/images.jpg" alt="米克斯阿寶" class="dialog-img">
+    <p>年齡：約 3 歲<br>個性：忠誠、有點害羞 🐕🦺<br>健康狀況：已接種疫苗</p>
+    <button class="btn" onclick="this.closest('dialog').close()">關閉</button>
+  </dialog>
+
+   <!-- 拉布拉多多多 -->
+  <div class="animal-card">
+    <img src="images/images (2).jpg" alt="拉布拉多多多" class="animal-img" onclick="document.getElementById('info5').showModal()">
+    <p>🐕 拉布拉多多多</p>
+  </div>
+
+  <dialog id="info5" class="animal-dialog">
+    <h2>🐕 多多</h2>
+    <img src="images/images (2).jpg alt="拉布拉多多多" class="dialog-img">
+    <p>年齡：約 6 歲<br>個性：忠誠、有點害羞 🐕🦺<br>健康狀況：已接種疫苗</p>
+    <button class="btn" onclick="this.closest('dialog').close()">關閉</button>
+  </dialog>
+
+
+   <!-- 橘貓小米 -->
+  <div class="animal-card">
+    <img src="images/橘貓3.webp" alt="橘貓小米" class="animal-img" onclick="document.getElementById('info3').showModal()">
+    <p>🐱 橘貓小米</p>
+  </div>
+
+  <dialog id="info3" class="animal-dialog">
+    <h2>🐱 小米</h2>
+    <img src="images/橘貓3.webp" alt="橘貓小米" class="dialog-img">
+    <p>年齡：約 4 歲<br>個性：忠誠、有點害羞 🐕🦺<br>健康狀況：已接種疫苗</p>
+    <button class="btn" onclick="this.closest('dialog').close()">關閉</button>
+  </dialog>
+
+     <!-- 灰貓露西 -->
+  <div class="animal-card">
+    <img src="images/images (1).jpg" alt="灰貓露西" class="animal-img" onclick="document.getElementById('info4').showModal()">
+    <p>🐈‍⬛ 灰貓露西</p>
+  </div>
+
+  <dialog id="info4" class="animal-dialog">
+    <h2>🐈‍⬛ 露西</h2>
+    <img src="images/images (1).jpg" alt="灰貓露西" class="dialog-img">
+    <p>年齡：約 5 歲<br>個性：忠誠、有點害羞 🐕🦺<br>健康狀況：已接種疫苗</p>
+    <button class="btn" onclick="this.closest('dialog').close()">關閉</button>
+  </dialog>
+
+   <!-- 黑貓波波 -->
+  <div class="animal-card">
+    <img src="images/640.jpeg" alt="黑貓波波" class="animal-img" onclick="document.getElementById('info6').showModal()">
+    <p>🐈‍⬛ 黑貓波波</p>
+  </div>
+
+  <dialog id="info6" class="animal-dialog">
+    <h2>🐈‍⬛ 波波</h2>
+    <img src="images/640.jpeg" alt="黑貓波波" class="dialog-img">
+    <p>年齡：約 7 歲<br>個性：忠誠、有點害羞 🐕🦺<br>健康狀況：已接種疫苗</p>
+    <button class="btn" onclick="this.closest('dialog').close()">關閉</button>
+  </dialog>
+
+   <!-- 黃金鼠小奶油 -->
+  <div class="animal-card">
+    <img src="images/930ae050.webp" alt="黃金鼠皮皮" class="animal-img" onclick="document.getElementById('info7').showModal()">
+    <p>🐹 黃金鼠皮皮</p>
+  </div>
+
+  <dialog id="info7" class="animal-dialog">
+    <h2>🐹 皮皮</h2>
+    <img src="images/930ae050.webp" alt="黃金鼠皮皮" class="dialog-img">
+    <p>年齡：約 2 個月<br>個性：膽小但會慢慢親人🧡<br>健康狀況：良好，已驅蟲</p>
+    <button class="btn" onclick="this.closest('dialog').close()">關閉</button>
+  </dialog>
+  
+   <!-- 小白兔球球 -->
+  <div class="animal-card">
+    <img src="images/4cf18f847f_m.jpg" alt="小白兔球球" class="animal-img" onclick="document.getElementById('info8').showModal()">
+    <p>🐰 小白兔球球</p>
+  </div>
+
+  <dialog id="info8" class="animal-dialog">
+    <h2>🐰 球球</h2>
+    <img src="images/4cf18f847f_m.jpg" alt="小白兔球球" class="dialog-img">
+    <p>年齡：約 9 歲<br>個性：忠誠、有點害羞 🐕🦺<br>健康狀況：已接種疫苗</p>
+    <button class="btn" onclick="this.closest('dialog').close()">關閉</button>
+  </dialog>
+
+   <!-- 鸚鵡綠豆 -->
+  <div class="animal-card">
+    <img src="images/77cb6990-3815-471a-85e8-5c560af8e589.jpeg" alt="鸚鵡綠豆" class="animal-img" onclick="document.getElementById('info9').showModal()">
+    <p>🦜 鸚鵡綠豆</p>
+  </div>
+
+  <dialog id="info9" class="animal-dialog">
+    <h2>🦜 綠豆</h2>
+    <img src="images/77cb6990-3815-471a-85e8-5c560af8e589.jpeg" alt="鸚鵡綠豆" class="dialog-img">
+    <p>年齡：約 10 歲<br>個性：忠誠、有點害羞 🐕🦺<br>健康狀況：已接種疫苗</p>
+    <button class="btn" onclick="this.closest('dialog').close()">關閉</button>
+  </dialog>
+  
+
+</div>
+
+  </div>
+
+  <footer>
+    © 2025 幸福毛孩領養園地 | 傳遞愛，從領養開始 🐾
+  </footer>
+</body>
+</html>
